@@ -52,6 +52,11 @@ body {
     border-color: #007bff;
 }
 
+.upload-area.drag-over {
+    border-color: #007bff;
+    background-color: #e8f0fe;
+}
+
 .upload-text {
     color: #666;
     font-size: 16px;
